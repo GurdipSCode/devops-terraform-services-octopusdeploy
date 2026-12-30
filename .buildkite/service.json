@@ -1,0 +1,5 @@
+{
+  "provider": "octopusdeploy",
+  "templates_repository": "https://github.com/GurdipSCode/devops-buildkite-pipeline-templates.git",
+  "templates_commit": "4fc9cf0e216213c2802fa6cde96d70b38a6e8186"
+}
